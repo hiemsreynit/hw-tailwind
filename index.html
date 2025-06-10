@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./src/output.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Dangrek&family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Poetsen+One&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+        body {
+             font-family: "Roboto", sans-serif;
+             width: 100vw;
+             height: 100vh;
+        }
+    </style>
+</head>
+<body><!-- Header for large devices -->
+    <header class="w-full hidden md:flex bg-accent px-10 lg:px-40 justify-between border-b border-gray-200 py-2">
+        <section class="w-1/2 flex items-center gap-x-16"> 
+            <figure class="flex items-center gap-2">
+                <img src="/images/logo.png" alt="logo" class="w-10">
+                <p class="text-primary font-bold">BrightSmile</p>
+            </figure>
+            <nav class="flex items-center">
+                <ul class="flex gap-10 items-center">
+                    <li><a href="index.html" class="text-md text-primary">Home</a></li>
+                    <li><a href="./pages/about.html" class="text-md text-primary">About</a></li>
+                    <li><a href="./pages/contact.html" class="text-md text-primary">Contact</a></li>
+                </ul>
+            </nav>
+        </section>
+
+        <section class="w-1/2 flex justify-end items-center gap-x-6">
+            <div class="bg-white w-40 px-2 py-1 rounded-full flex justify-between items-center border border-gray-200">
+                <label for="search" class="text-gray-400 text-sm">Search here</label>
+                <i class="fa-solid fa-magnifying-glass text-gray-400"></i>
+            </div>
+            <button class="bg-secondary w-20 h-10 rounded-full text-sm text-white">
+                Login
+            </button>
+        </section>
+    </header>
+
+    <!-- Header for small devices -->
+    <header class="flex justify-between items-center p-4 md:hidden">
+        <figure class="flex items-center gap-2">
+            <img src="/images/logo.png" alt="logo" class="w-10">
+            <p class="text-primary font-bold">BrightSmile</p>
+        </figure>
+        <button type="button">
+            <i class="fa-solid fa-circle-chevron-down w-8 text-primary"></i>
+        </button>
+    </header>
+
+    <main>
+        <section class="bg-primary w-full rounded-b-[60px] flex flex-col lg:flex-row justify-center items-center relative py-10">
+            <!-- Text Section -->
+            <section class="w-full lg:w-1/2 px-6 sm:px-10 lg:px-40 flex flex-col items-center lg:items-start gap-y-4">
+                <div class="bg-gray-400 flex gap-2 justify-center items-center opacity-70 w-28 rounded-2xl py-1">
+                    <i class="fa-solid fa-heart text-xs text-white"></i>
+                    <p class="text-xs text-white">Health Check</p>
+                </div>
+                <div>
+                    <p class="text-2xl md:text-5xl lg:text-6xl font-bold text-white text-center lg:text-left">
+                        Your Smile,<br>Our Priority
+                    </p>
+                    <p class="text-white text-center lg:text-left mt-2">
+                        Experience expert dental care in a comfortable, modern environment.
+                        From routine check-ups to advanced treatments — we’re here to keep your smile healthy and bright.
+                    </p>
+                </div>
+                <div class="flex gap-4 flex-wrap justify-center lg:justify-start">
+                    <button type="button" class="bg-secondary rounded-full px-5 py-2 text-white text-sm">
+                        Learn more
+                    </button>
+                    <button type="button" class="text-sm border border-gray-200 text-white rounded-full px-5 py-2 flex items-center gap-2">
+                        <i class="fa-solid fa-phone"></i>
+                        (+855) 123-456-789
+                    </button>
+                </div>
+            </section>
+
+            <!-- Image Section -->
+            <figure class="w-full lg:w-1/2 px-6 lg:px-40 mt-10 lg:mt-0 flex justify-center">
+                <img src="/images/doctors.png" alt="doctors" class="w-2/3 lg:w-full max-w-[500px]">
+            </figure>
+        </section>
+        <section class="mt-10 ">
+            <section class="flex justify-between px-40">
+                <span><p class="text-textDark text-md md:tex-xl lg:text-2xl">Extra Ordinary</p>
+                    <p class="text-primary text-md md:tex-xl lg:text-2xl">Health Solution</p>
+                </span>
+                <button type="submit" class="bg-secondary text-white rounded-full px-5 py-2">Get to know us</button>
+            </section>
+        </section>
+    </main>
+    <footer>
+
+    </footer>
+</body>
+</html>
