@@ -2,9 +2,20 @@
 
 @theme {
     --color-primary: #4A90E2;
-    --color-secondary: #A8E6CF;
+    --color-secondary: #8CD4BB;
     --color-accent: #F9FAFB;
     --color-background: #F9FAFB;
     --color-head/foot: #2C3E50;
-    --color-textDark:   #333333;
-}
+    --color-textDark: #333333;
+    --color-btn-hover: #6BBAA3;
+
+    --color-primary-darker: #6BA4E8;          
+    --color-secondary-draker: #7AC5AA;        
+    --color-accent-dark: #2D3748;           
+    --color-background-dark: #1A202C;      
+    --color-head/foot-dark: #1E293B;        
+    --color-textDark-dark: #E2E8F0;         
+    --color-btn-hover-dark: #5DAA94;  
+}    
+
+@custom-variant dark (&:where(.dark, .dark *));

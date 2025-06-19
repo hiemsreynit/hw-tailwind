@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - HealthHouse</title>
+    <link rel="stylesheet" href="../output.css"> 
+    <link rel="stylesheet" href="../js/darkMode.js">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Dangrek&family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900;1,100..900&family=Poetsen+One&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+        body {
+             font-family: "Roboto", sans-serif;
+        }
+    </style>
+    <script>
+        function toggleDarkMode() {
+            const htmlElement = document.documentElement;
+            htmlElement.classList.toggle('dark');
+                if (htmlElement.classList.contains('dark')) {
+                    localStorage.setItem('theme', 'dark');
+                } else {
+                    localStorage.setItem('theme', 'light');
+                }
+        } 
+        document.addEventListener('DOMContentLoaded', () => {
+            const savedTheme = localStorage.getItem('theme');
+            if (savedTheme === 'dark') {
+                document.documentElement.classList.add('dark');
+            }
+        });
+    </script>
+</head>
+<body class="bg-white dark:bg-gray-900">
+    <header class="w-full hidden md:flex bg-accent dark:bg-accent-dark px-10 lg:px-40 justify-between border-b border-gray-200 dark:border-gray-700 py-2">
+        <section class="w-1/2 flex items-center gap-x-16"> 
+            <figure class="flex items-center gap-2">
+                <img src="../images/logo.png" alt="HealthHouse logo" class="w-10">
+                <p class="text-primary dark:text-textDark-dark font-bold">HealthHouse</p>
+            </figure>
+            <nav class="flex items-center">
+                <ul class="flex gap-10 items-center">
+                    <li><a href="../../index.html" class="text-md text-primary dark:text-textDark-dark hover:text-secondary dark:hover:text-secondary-draker transition-colors duration-300">Home</a></li>
+                    <li><a href="about.html" class="text-md text-primary dark:text-textDark-dark font-semibold">About</a></li>
+                    <li><a href="contact.html" class="text-md text-primary dark:text-textDark-dark hover:text-secondary dark:hover:text-secondary-draker transition-colors duration-300">Contact</a></li>
+                </ul>
+            </nav>
+        </section>
+
+        <section class="w-1/2 flex justify-end items-center gap-x-6">
+            <div class="relative flex items-center">
+                <input type="text" class="text-gray-400 dark:text-textDark-dark text-sm bg-white dark:bg-gray-700 w-40 px-3 py-1 rounded-full border border-gray-200 dark:border-gray-600 focus:outline-none focus:ring-1 focus:ring-primary dark:focus:ring-primary-darker transition-colors duration-300"
+                        placeholder="Search here">
+                <i class="fa-solid fa-magnifying-glass text-gray-400 dark:text-textDark-dark absolute right-3"></i>
+            </div>
+            <button class="bg-secondary w-20 h-10 rounded-full text-sm text-white hover:bg-btn-hover transition-colors duration-300">
+                Login
+            </button>
+             <div>
+                <button onclick="toggleDarkMode()" class="flex items-center justify-center w-16 mt-2 text-gray-900 dark:text-white rounded">🌙 / ☀️</button>
+            </div>
+        </section>
+    </header>
+
+    <header class="flex justify-between items-center p-4 md:hidden border-b border-gray-200 dark:border-gray-700 bg-accent dark:bg-accent-darker">
+        <figure class="flex items-center gap-2">
+            <img src="../images/logo.png" alt="HealthHouse logo" class="w-10">
+            <p class="text-primary dark:text-gray-100 font-bold">HealthHouse</p>
+        </figure>
+        <div class="flex items-center gap-4">
+            <button id="theme-toggle-mobile" type="button" class="p-2 rounded-full bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-gray-200 text-xl w-10 h-10 flex items-center justify-center hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors duration-300" aria-label="Toggle dark mode">
+                </button>
+            <button type="button" aria-label="Open mobile menu">
+                <i class="fa-solid fa-bars w-8 text-primary dark:text-gray-200 text-xl"></i>
+            </button>
+        </div>
+    </header>
+
+    <main class="py-12 bg-white dark:bg-gray-900">
+        <section class="w-full text-center py-16 bg-primary dark:bg-primary-darker text-white rounded-b-[60px] mb-12">
+            <div class="max-w-3xl mx-auto px-6">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4">About HealthHouse</h1>
+                <p class="text-lg md:text-xl opacity-90">
+                    Dedicated to providing exceptional healthcare, where your well-being is our utmost priority.
+                </p>
+            </div>
+        </section>
+
+        <section class="max-w-5xl mx-auto px-6 lg:px-8 py-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <figure class="order-2 lg:order-1 flex justify-center">
+                    <img src="../images/doc1.svg" alt="Doctors collaborating" class="w-full max-w-md rounded-lg shadow-xl dark:shadow-none">
+                </figure>
+                <div class="order-1 lg:order-2">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-800 dark:text-gray-100 mb-6">Our Story: A Foundation of Care</h2>
+                    <p class="text-gray-700 dark:text-gray-300 leading-relaxed mb-4">
+                        HealthHouse was founded in <span class="font-semibold">2005</span> with a simple yet profound vision: to create a healthcare environment where patients feel truly cared for, listened to, and empowered in their health decisions. What began as a small dental practice has grown into a comprehensive health center, embracing various specialties to serve our community better.
+                    </p>
+                    <p class="text-gray-700 dark:text-gray-300 leading-relaxed">
+                        Over the years, we've remained committed to our founding principles of excellence, compassion, and innovation. We continuously invest in advanced technology and ongoing training for our staff to ensure we deliver the highest standard of care possible. Every smile, every recovery, every healthy step forward is a testament to our journey.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-gray-50 dark:bg-gray-800 py-12 px-6">
+            <div class="max-w-5xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-bold text-center text-gray-800 dark:text-gray-100 mb-10">Our Mission & Core Values</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="flex flex-col items-center text-center p-6 bg-white dark:bg-gray-700 rounded-lg shadow-md border-t-4 border-primary dark:border-primary-light hover:shadow-lg dark:hover:shadow-xl transition-shadow duration-300">
+                        <i class="fa-solid fa-bullseye text-4xl text-primary dark:text-primary-light mb-4"></i>
+                        <h3 class="text-xl font-semibold text-gray-800 dark:text-gray-100 mb-3">Our Mission</h3>
+                        <p class="text-gray-600 dark:text-gray-300">
+                            To deliver comprehensive, compassionate, and personalized healthcare solutions that promote long-term well-being and a healthier community.
+                        </p>
+                    </div>
+                    <div class="flex flex-col items-center text-center p-6 bg-white dark:bg-gray-700 rounded-lg shadow-md border-t-4 border-secondary dark:border-secondary-light hover:shadow-lg dark:hover:shadow-xl transition-shadow duration-300">
+                        <i class="fa-solid fa-hand-holding-heart text-4xl text-secondary dark:text-secondary-light mb-4"></i>
+                        <h3 class="text-xl font-semibold text-gray-800 dark:text-gray-100 mb-3">Compassion</h3>
+                        <p class="text-gray-600 dark:text-gray-300">
+                            We treat every patient with empathy, respect, and kindness, understanding their unique needs and concerns.
+                        </p>
+                    </div>
+                    <div class="flex flex-col items-center text-center p-6 bg-white dark:bg-gray-700 rounded-lg shadow-md border-t-4 border-primary dark:border-primary-light hover:shadow-lg dark:hover:shadow-xl transition-shadow duration-300">
+                        <i class="fa-solid fa-lightbulb text-4xl text-primary dark:text-primary-light mb-4"></i>
+                        <h3 class="text-xl font-semibold text-gray-800 dark:text-gray-100 mb-3">Excellence</h3>
+                        <p class="text-gray-600 dark:text-gray-300">
+                            We are committed to the highest standards of medical care, continuously learning and adopting best practices.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="max-w-5xl mx-auto px-6 lg:px-8 py-10">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-gray-800 dark:text-gray-100 mb-10">Why Choose HealthHouse?</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-md border-b-4 border-teal-500 dark:border-teal-400 hover:shadow-lg dark:hover:shadow-xl transition-shadow duration-300">
+                    <div class="flex items-center gap-4 mb-4">
+                        <i class="fa-solid fa-user-doctor text-3xl text-teal-600 dark:text-teal-400"></i>
+                        <h3 class="text-xl font-semibold text-gray-800 dark:text-gray-100">Experienced Specialists</h3>
+                    </div>
+                    <p class="text-gray-600 dark:text-gray-300">
+                        Our team comprises highly skilled and board-certified professionals dedicated to your health.
+                    </p>
+                </div>
+                <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-md border-b-4 border-primary dark:border-primary-light hover:shadow-lg dark:hover:shadow-xl transition-shadow duration-300">
+                    <div class="flex items-center gap-4 mb-4">
+                        <i class="fa-solid fa-clinic-medical text-3xl text-primary dark:text-primary-light"></i>
+                        <h3 class="text-xl font-semibold text-gray-800 dark:text-gray-100">Modern Facilities</h3>
+                    </div>
+                    <p class="text-gray-600 dark:text-gray-300">
+                        Equipped with state-of-the-art technology for accurate diagnostics and effective treatments.
+                    </p>
+                </div>
+                <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-md border-b-4 border-secondary dark:border-secondary-light hover:shadow-lg dark:hover:shadow-xl transition-shadow duration-300">
+                    <div class="flex items-center gap-4 mb-4">
+                        <i class="fa-solid fa-handshake text-3xl text-secondary dark:text-secondary-light"></i>
+                        <h3 class="text-xl font-semibold text-gray-800 dark:text-gray-100">Patient-Centric Approach</h3>
+                    </div>
+                    <p class="text-gray-600 dark:text-gray-300">
+                        We prioritize clear communication, personalized care plans, and a comfortable experience.
+                    </p>
+                </div>
+                <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-md border-b-4 border-primary dark:border-primary-light hover:shadow-lg dark:hover:shadow-xl transition-shadow duration-300">
+                    <div class="flex items-center gap-4 mb-4">
+                        <i class="fa-solid fa-hospital-user text-3xl text-primary dark:text-primary-light"></i>
+                        <h3 class="text-xl font-semibold text-gray-800 dark:text-gray-100">Holistic Wellness</h3>
+                    </div>
+                    <p class="text-gray-600 dark:text-gray-300">
+                        Beyond treatment, we focus on preventive care and promoting overall health and well-being.
+                    </p>
+                </div>
+                 <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-md border-b-4 border-secondary dark:border-secondary-light hover:shadow-lg dark:hover:shadow-xl transition-shadow duration-300">
+                    <div class="flex items-center gap-4 mb-4">
+                        <i class="fa-solid fa-map-location-dot text-3xl text-secondary dark:text-secondary-light"></i>
+                        <h3 class="text-xl font-semibold text-gray-800 dark:text-gray-100">Convenient Location</h3>
+                    </div>
+                    <p class="text-gray-600 dark:text-gray-300">
+                        Easily accessible from all major areas, with ample parking availability.
+                    </p>
+                </div>
+                <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-md border-b-4 border-teal-500 dark:border-teal-400 hover:shadow-lg dark:hover:shadow-xl transition-shadow duration-300">
+                    <div class="flex items-center gap-4 mb-4">
+                        <i class="fa-solid fa-child text-3xl text-teal-600 dark:text-teal-400"></i>
+                        <h3 class="text-xl font-semibold text-gray-800 dark:text-gray-100">Family-Friendly</h3>
+                    </div>
+                    <p class="text-gray-600 dark:text-gray-300">
+                        We provide care for all ages, ensuring a welcoming environment for your entire family.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-gray-100 dark:bg-gray-800 py-12 px-6">
+            <div class="max-w-5xl mx-auto text-center">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 dark:text-gray-100 mb-8">Meet Our Dedicated Team</h2>
+                <p class="text-gray-600 dark:text-gray-300 mb-10 max-w-2xl mx-auto">
+                    Our compassionate and skilled professionals are at the heart of HealthHouse. With diverse expertise and a shared commitment to patient care, we work together to ensure your optimal health.
+                </p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+                    <div class="bg-white dark:bg-gray-700 p-6 rounded-lg shadow-md hover:shadow-lg dark:hover:shadow-xl transition-shadow duration-300">
+                        <img src="../images/doc2.svg" alt="Dr. Jane Doe" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+                        <h4 class="text-lg font-bold text-gray-800 dark:text-gray-100">Dr. Jane Doe</h4>
+                        <p class="text-primary dark:text-primary-light text-sm mb-2">Chief Medical Officer</p>
+                        <p class="text-gray-600 dark:text-gray-300 text-sm">Specializing in general health and preventative care.</p>
+                        <div class="flex justify-center gap-3 mt-4">
+                            <a href="#" class="text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary-light transition-colors duration-300"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary-light transition-colors duration-300"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="bg-white dark:bg-gray-700 p-6 rounded-lg shadow-md hover:shadow-lg dark:hover:shadow-xl transition-shadow duration-300">
+                        <img src="../images/doc3.svg" alt="Dr. John Smith" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+                        <h4 class="text-lg font-bold text-gray-800 dark:text-gray-100">Dr. John Smith</h4>
+                        <p class="text-primary dark:text-primary-light text-sm mb-2">Head Dentist</p>
+                        <p class="text-gray-600 dark:text-gray-300 text-sm">Expert in cosmetic and restorative dentistry.</p>
+                        <div class="flex justify-center gap-3 mt-4">
+                            <a href="#" class="text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary-light transition-colors duration-300"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary-light transition-colors duration-300"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="bg-white dark:bg-gray-700 p-6 rounded-lg shadow-md hover:shadow-lg dark:hover:shadow-xl transition-shadow duration-300">
+                        <img src="../images/doc4.svg" alt="Dr. Sarah Lee" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+                        <h4 class="text-lg font-bold text-gray-800 dark:text-gray-100">Dr. Sarah Lee</h4>
+                        <p class="text-primary dark:text-primary-light text-sm mb-2">Pediatric Specialist</p>
+                        <p class="text-gray-600 dark:text-gray-300 text-sm">Passionate about child health and development.</p>
+                        <div class="flex justify-center gap-3 mt-4">
+                            <a href="#" class="text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary-light transition-colors duration-300"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary-light transition-colors duration-300"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="bg-white dark:bg-gray-700 p-6 rounded-lg shadow-md hover:shadow-lg dark:hover:shadow-xl transition-shadow duration-300">
+                        <img src="../images/doc5.svg" alt="Nurse Emily White" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+                        <h4 class="text-lg font-bold text-gray-800 dark:text-gray-100">Nurse Emily White</h4>
+                        <p class="text-primary dark:text-primary-light text-sm mb-2">Head Nurse</p>
+                        <p class="text-gray-600 dark:text-gray-300 text-sm">Ensuring patient comfort and smooth operations.</p>
+                        <div class="flex justify-center gap-3 mt-4">
+                            <a href="#" class="text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary-light transition-colors duration-300"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary-light transition-colors duration-300"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="max-w-5xl mx-auto px-6 lg:px-8 py-10 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-800 dark:text-gray-100 mb-6">Ready to Experience Exceptional Care?</h2>
+            <p class="text-gray-600 dark:text-gray-300 mb-8 max-w-2xl mx-auto">
+                Discover the HealthHouse difference. We look forward to welcoming you and providing the quality care you deserve.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="contact.html" class="bg-secondary text-white rounded-full px-8 py-3 text-lg font-semibold hover:bg-btn-hover transition-colors duration-300 shadow-md">
+                    <i class="fa-solid fa-calendar-check mr-2"></i> Book an Appointment
+                </a>
+                <a href="contact.html" class="border border-primary dark:border-primary-light text-primary dark:text-primary-light rounded-full px-8 py-3 text-lg font-semibold hover:bg-primary dark:hover:bg-primary-darker hover:text-white transition-colors duration-300 shadow-md">
+                    <i class="fa-solid fa-phone mr-2"></i> Contact Us
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-accent dark:bg-accent-darker py-8">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <p class="text-sm font-medium text-gray-700 dark:text-gray-300">© 2025 HealthHouse. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="../js/toggle-dark-mode.js" defer></script>
+</body>
+</html>
